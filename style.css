@@ -1,0 +1,120 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #9b5b52;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    width: 100%;
+    font-weight: 500;
+    font-size: 40px;
+    color: black;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Image */
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Main Box */
+.box {
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 20px black;
+    background: white;
+}
+
+/* Input */
+#taskInput {
+    width: 65%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 3px 3px 10px gray;
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #8f0d82;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Filter Section */
+.filter-section {
+    margin: 10px 0;
+    display: flex;
+}
+
+.filter-section button {
+    flex: 1;
+    margin: 5px;
+    background: lightblue;
+}
+
+/* Task List */
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #916262;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+/* Completed Task */
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Action Buttons */
+.actions button {
+    margin-left: 5px;
+    background: red;
+}
+
+.actions .toggle {
+    background: lightgreen;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .box {
+        max-width: 500px;
+    }
+}
+    
